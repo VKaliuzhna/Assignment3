@@ -8,6 +8,3 @@ if len(b) > 0:
         print(min(b))
 else:
         print("NO")
-
-
-
